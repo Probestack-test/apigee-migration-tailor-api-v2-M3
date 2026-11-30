@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="5" name="apigee-migration-tailor-api-v2">
+    <Basepaths>/apigee-migration-tailor-api-v2</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1787929665829</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description></Description>
+    <DisplayName>apigee-migration-tailor-api-v2</DisplayName>
+    <LastModifiedAt>1787929665829</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:60604cb4d4e276f3229144d28bf141794688668ca0997201c131002efa3b1dc0f21306f42e72955f0309b741f96be0a1b65fcdb956ab1e3b59dfeec6b05bad47:ap-northeast-1</ManifestVersion>
+    <Policies>
+        <Policy>AssignMessage.SetConsumerName</Policy>
+        <Policy>JavaScript.SetResponsePayload</Policy>
+        <Policy>JavaScript.ValidateId</Policy>
+        <Policy>RaiseFault.SetErrorResponse</Policy>
+        <Policy>remove-query-param-apikey</Policy>
+        <Policy>verify-api-key</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources>
+        <Resource>jsc://setResponsePayload.js</Resource>
+        <Resource>jsc://validateId.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

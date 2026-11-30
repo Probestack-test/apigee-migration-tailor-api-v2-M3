@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="AssignMessage.SetConsumerName" version="SHA-512:c684935d551a658fe97b2f3afcca2aa62ba7f265a66182ae7787d1b820a23934705ebd12a7f18ea2897dfa5e78d7407985e95e713849f14bdae95215ab6fe120"/>
+        <VersionInfo resourceName="JavaScript.SetResponsePayload" version="SHA-512:9a9a4bff11a41b6277fc71076ade777192ce2914c9ad3bc8c0b8b4c562b3eaa7ddd05ac18d2dc7677641df711c655b2ca1757db860645d1d5569f1371d3ce655"/>
+        <VersionInfo resourceName="JavaScript.ValidateId" version="SHA-512:10105167ca319a1737da6ee8e5a7801791d573c0ae4aded71417f85c32dfb0496520255b6218b1d5675ea13bc29da1097600d65393fd54ea87e17a52c221b23d"/>
+        <VersionInfo resourceName="RaiseFault.SetErrorResponse" version="SHA-512:932898323a4aa46f49822bbdbdf257ff5a4a106214602bcee529fc5617444516b119b2dc41238fcc39d7849a17712036596ea2a2449daa3316f34a2f51ebb93f"/>
+        <VersionInfo resourceName="remove-query-param-apikey" version="SHA-512:bebd2e662024f852231175e62f9aa7367aec21aa9ab4541f19e85d7d0f5d8dabe69cd2aea0ef00676549e0e7867693a907b8f661a0a7a4773587fd135a3b5f09"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:9d21c001f5d13847f6dde6b398e273b0ababfc8806078dd916e624fbd40776159163c962f9da28d3c0da778ce750fc8d701be4d4c1265ead523fb265d073637d"/>
+    </ProxyEndpoints>
+    <Resources>
+        <VersionInfo resourceName="jsc://setResponsePayload.js" version="SHA-512:2eb4dc5db07fac1c9f9f71957bd3426f05990b88da4d9a69a1af3185f6aa65166ce3a62bbf903a54ca85e147a97beb23aba2794b6c34fc4a0ada3c61b860a473"/>
+        <VersionInfo resourceName="jsc://validateId.js" version="SHA-512:66afa20e3f2253bc515cb386935d334c25408a0f7034f4308f2ed6af001df671ff93f4662cb7a71854bea9abe417589ad2a036a2fbb3381dfd69cdcff56a2530"/>
+    </Resources>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:6d37e720cd9ccd5db85823ead30ee9cd731868f80c7dfa6af3664a9316baa101d98e285f9a2e416f2057a7437a14ccd85f2136df9dc7ebeef3c21d24646e3041"/>
+    </TargetEndpoints>
+</Manifest>
