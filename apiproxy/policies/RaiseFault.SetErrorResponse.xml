@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault async="false" continueOnError="false" enabled="true" name="RaiseFault.SetErrorResponse">
+    <DisplayName>RaiseFault.SetErrorResponse</DisplayName>
+    <Properties/>
+    <FaultResponse>
+        <Set>
+            <Headers/>
+            <Payload contentType="application/json">
+                {
+                  "error": "{js.validation.message}"
+                }
+            </Payload>
+            <StatusCode>{js.validation.code}</StatusCode>
+            <ReasonPhrase>Bad Request</ReasonPhrase>
+        </Set>
+    </FaultResponse>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <!-- Trigger only when validation fails -->
+    <Condition>(js.validation.error = "true")</Condition>
+</RaiseFault>
