@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="AssignMessage.SetConsumerName">
+    <DisplayName>AssignMessage.SetConsumerName</DisplayName>
+    <Properties/>
+    <Add>
+        <Headers>
+            <Header name="consumer">probestack</Header>
+        </Headers>
+    </Add>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="response"/>
+</AssignMessage>
